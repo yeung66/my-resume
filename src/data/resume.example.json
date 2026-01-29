@@ -1,0 +1,87 @@
+{
+  "basics": {
+    "name": "张小明",
+    "title": "全栈开发工程师",
+    "email": "demo@example.com",
+    "phone": "",
+    "location": "北京",
+    "summary": "5年全栈开发经验，专注于分布式系统与云原生应用开发。热爱开源，持续学习。",
+    "profiles": [
+      {
+        "network": "GitHub",
+        "url": "https://github.com",
+        "icon": "github"
+      },
+      {
+        "network": "博客",
+        "url": "https://example.com",
+        "icon": "globe"
+      }
+    ]
+  },
+  "skills": {
+    "languages": ["Java", "Go", "TypeScript", "Python"],
+    "frameworks": ["Spring Boot", "Gin", "React", "Vue"],
+    "tools": ["Docker", "Kubernetes", "Git", "CI/CD"],
+    "databases": ["MySQL", "PostgreSQL", "Redis", "MongoDB"]
+  },
+  "experience": [
+    {
+      "company": "某科技公司",
+      "position": "高级后端工程师",
+      "location": "北京",
+      "startDate": "2022-03",
+      "endDate": "至今",
+      "highlights": [
+        "负责核心交易系统的架构设计与开发，支撑日均千万级交易量",
+        "主导微服务改造项目，将单体应用拆分为 20+ 微服务",
+        "优化数据库查询性能，将核心接口 P99 延迟从 500ms 降至 50ms"
+      ]
+    },
+    {
+      "company": "某互联网公司",
+      "position": "后端开发工程师",
+      "location": "上海",
+      "startDate": "2019-07",
+      "endDate": "2022-02",
+      "highlights": [
+        "参与电商平台后端开发，负责订单与支付模块",
+        "设计并实现分布式限流方案，保障大促期间系统稳定性"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "开源项目 A",
+      "description": "一个高性能的 API 网关，支持动态路由、限流、熔断等功能",
+      "technologies": ["Go", "Redis", "etcd"],
+      "url": "https://github.com",
+      "highlights": [
+        "GitHub 1000+ Stars",
+        "支持每秒 10 万级请求转发"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "某某大学",
+      "degree": "本科",
+      "field": "计算机科学与技术",
+      "startDate": "2015-09",
+      "endDate": "2019-06",
+      "gpa": "",
+      "highlights": []
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {
+      "language": "中文",
+      "level": "母语"
+    },
+    {
+      "language": "英语",
+      "level": "流利"
+    }
+  ]
+}

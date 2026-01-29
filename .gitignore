@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal resume data (keep private)
+src/data/resume.local.json
+src/data/resume.json
+
+# Claude Code
+CLAUDE.md
+.claude/
